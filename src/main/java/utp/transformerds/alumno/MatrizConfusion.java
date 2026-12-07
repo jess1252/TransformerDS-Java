@@ -1,6 +1,7 @@
 package utp.transformerds.alumno;
 
 import utp.transformerds.ds.Estructuras;
+import java.util.Objects;
 
 /**
  * MATRIZ DE CONFUSIÓN
@@ -54,28 +55,45 @@ public final class MatrizConfusion implements Estructuras.Matriz {
      * @param predichas índices de las clases que predijo el modelo
      */
     public void registrar(int[] reales, int[] predichas) {
-        if (!multi) {
-            // Modo simple: incrementar la celda [real][predicha]
-            celdas[reales[0]][predichas[0]]++;
-            return;
-        }
+    Objects.requireNonNull(reales, "El arreglo de clases reales no puede ser null");
+    Objects.requireNonNull(predichas, "El arreglo de clases predichas no puede ser null");
 
-        // Modo multietiqueta: para cada clase calcular TN/FP/FN/TP
-        for (int k = 0; k < clases; k++) {
-            boolean esReal    = contiene(reales, k);
-            boolean esPredicha = contiene(predichas, k);
+    if (!multi && (reales.length == 0 || predichas.length == 0)) {
+        throw new IllegalArgumentException("Los arreglos no pueden estar vacíos en modo simple");
+    }
 
-            if (esReal && esPredicha) {
-                celdas[k][3]++; // TP: era de esa clase y el modelo acertó
-            } else if (!esReal && esPredicha) {
-                celdas[k][1]++; // FP: no era de esa clase pero el modelo dijo que sí
-            } else if (esReal && !esPredicha) {
-                celdas[k][2]++; // FN: era de esa clase pero el modelo no lo detectó
-            } else {
-                celdas[k][0]++; // TN: no era de esa clase y el modelo tampoco lo predijo
-            }
+    for (int clase : reales) {
+        if (clase < 0 || clase >= clases) {
+            throw new IllegalArgumentException("Índice de clase real fuera de rango: " + clase);
         }
     }
+
+    for (int clase : predichas) {
+        if (clase < 0 || clase >= clases) {
+            throw new IllegalArgumentException("Índice de clase predicha fuera de rango: " + clase);
+        }
+    }
+
+    if (!multi) {
+        celdas[reales[0]][predichas[0]]++;
+        return;
+    }
+
+    for (int k = 0; k < clases; k++) {
+        boolean esReal = contiene(reales, k);
+        boolean esPredicha = contiene(predichas, k);
+
+        if (esReal && esPredicha) {
+            celdas[k][3]++;
+        } else if (!esReal && esPredicha) {
+            celdas[k][1]++;
+        } else if (esReal && !esPredicha) {
+            celdas[k][2]++;
+        } else {
+            celdas[k][0]++;
+        }
+    }
+}
 
     // Verifica si un valor está dentro de un arreglo (búsqueda lineal)
     private static boolean contiene(int[] arreglo, int valor) {
