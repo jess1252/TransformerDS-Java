@@ -283,7 +283,6 @@ java -jar transformer-ds.jar preentrenar --corpus data/massive-es/pretrain.txt -
 - [Métricas](docs/evidencias/metrics.json)
 - [Historial de validación](docs/evidencias/historial_validacion.csv)
 - [Matriz de confusión](docs/evidencias/confusion_matrix.csv)
-
 ## 14. Archivos generados
 
 Los resultados de cada ejecución se almacenan en resultados/.
@@ -322,17 +321,54 @@ Los resultados de cada ejecución se almacenan en resultados/.
 
 **Francisco Jesús Cruz Hinojosa — j9dep7-oss**
 
-- Contribuciones pendientes de verificar.
+- Desarrollo de la interfaz gráfica Lunae mediante Java Swing.
+- Implementación del servidor HTTP.
+- Incorporación de recursos gráficos y componentes visuales.
+- Integración de la interfaz gráfica con el modelo Transformer.
+- Mejoras en la presentación de los resultados de clasificación.
+- Participación en las correcciones y mejoras de versiones anteriores.
+- Colaboración en el desarrollo grupal del proyecto.
 
 **Gabriel Milandro Saraza Sucasaire — Gabriel Milan**
 
-- Contribuciones pendientes de verificar.
+- Participación en la implementación de pilas y colas.
+- Desarrollo de operaciones para el procesamiento de solicitudes.
+- Colaboración en la gestión del historial de resultados.
+- Revisión y corrección de estructuras de datos.
+- Participación en las pruebas de funcionamiento del sistema.
+- Aportes en el desarrollo de los avances anteriores.
+- Colaboración en la revisión y mejora del código fuente.
 
 **Joel Antonio Hurtado Alvarez — joan1416**
 
-- Contribuciones pendientes de verificar.
+- Participación en el desarrollo de pilas y colas.
+- Colaboración en las operaciones de almacenamiento y recuperación de datos.
+- Revisión del funcionamiento de las estructuras implementadas.
+- Corrección de errores en versiones anteriores del proyecto.
+- Participación en las pruebas e integración de componentes.
+- Aportes en la organización y mejora del código fuente.
+- Colaboración en el desarrollo de los avances grupales.
 
-Las contribuciones individuales se respaldan mediante el historial de commits del repositorio GitHub.
+### Consideraciones sobre las contribuciones
+
+El proyecto fue desarrollado de manera colaborativa durante
+las diferentes etapas del curso, mediante reuniones grupales,
+intercambio de archivos, implementación de estructuras de
+datos, pruebas y correcciones del código fuente.
+
+Parte de las contribuciones se realizó de manera local,
+sin acceso directo al repositorio GitHub. Por este motivo,
+el historial de commits no representa la totalidad de los
+aportes realizados por cada integrante durante el desarrollo
+del proyecto.
+
+## 16. Conclusiones
+
+El proyecto integra estructuras de datos con un sistema de clasificación de solicitudes basado en inteligencia artificial.
+
+Las siete estructuras superaron las verificaciones generales. El modelo alcanzó una exactitud de 91.79% y un macro-F1 de 0.9167 en el conjunto de prueba.
+
+La comparación experimental permitió comprobar que el AVL conserva una altura significativamente menor que el ABB convencional ante inserciones ascendentes, manteniendo el orden y la recuperación de los datos.
 ## 16. Conclusiones
 
 El proyecto integra estructuras de datos con un sistema de clasificación de solicitudes basado en inteligencia artificial.
