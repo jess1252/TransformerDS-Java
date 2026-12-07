@@ -326,7 +326,10 @@ Los resultados de cada ejecución se almacenan en resultados/.
 
 **Gabriel Milandro Saraza Sucasaire — Gabriel Milan**
 
-- Contribuciones pendientes de verificar.
+- Implementación de estructuras de datos en Java.
+- Desarrollo de listas enlazadas, pilas y colas.
+- Implementación del arreglo de etiquetas y matriz de confusión.
+- Integración de las estructuras para gestionar solicitudes y resultados del sistema.
 
 **Joel Antonio Hurtado Alvarez — joan1416**
 
@@ -368,6 +371,9 @@ interfaz Swing, servidor HTTP y recursos graficos.
 Albert Jesus Mamani Huamani realizo la integracion
 con el repositorio, conservando las estructuras de
 datos, pruebas, documentacion y evidencias anteriores.
+
+Gabriel Milandro Saraza Sucasaire entrego  estructuras de datos en Java, pilas y colas,
+etiquetas y matriz y estructuras para gestionar solicitudes y resultados
 
 La consola se conserva para demostrar las operaciones
 de cola, pila, ABB y AVL.
