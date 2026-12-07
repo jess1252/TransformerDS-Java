@@ -4,7 +4,8 @@
 
 **Curso:** Algoritmos y Estructuras de Datos  
 **Año:** 2026
-
+<img width="1647" height="1046" alt="image" src="https://github.com/user-attachments/assets/bf76721a-aa10-44f2-85c2-51eb22349180" />
+prueba de funcionamiento correcto 
 ## 1. Descripción del proyecto
 
 TransformerDS es un sistema de clasificación de solicitudes en español mediante un modelo Transformer. El proyecto integra estructuras de datos implementadas en Java para gestionar el entrenamiento, la evaluación, el procesamiento de solicitudes y la recuperación de resultados.
