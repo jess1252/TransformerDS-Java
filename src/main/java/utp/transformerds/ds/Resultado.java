@@ -29,3 +29,5 @@ public record Resultado(Solicitud solicitud, String[] clases, double[] probabili
         return etiquetas.clone();
     }
 }
+
+as
