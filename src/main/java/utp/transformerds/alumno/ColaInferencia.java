@@ -2,6 +2,7 @@ package utp.transformerds.alumno;
 
 import utp.transformerds.ds.Estructuras;
 import utp.transformerds.ds.Solicitud;
+import java.util.Objects;
 
 /**
  * COLA DE INFERENCIA (FIFO)
@@ -51,18 +52,18 @@ public final class ColaInferencia implements Estructuras.Cola {
      * Si la cola estaba vacía, el nuevo nodo es frente y final a la vez.
      */
     public void encolar(Solicitud solicitud) {
-        Nodo nuevo = new Nodo(solicitud);
-        if (final_ == null) {
-            // Cola vacía: el nodo es tanto frente como final
-            frente = nuevo;
-            final_ = nuevo;
-        } else {
-            // Cola con elementos: enlazamos al final y movemos el puntero
-            final_.siguiente = nuevo;
-            final_ = nuevo;
-        }
-        tamaño++;
+    Objects.requireNonNull(solicitud, "La solicitud no puede ser null");
+
+    Nodo nuevo = new Nodo(solicitud);
+    if (final_ == null) {
+        frente = nuevo;
+        final_ = nuevo;
+    } else {
+        final_.siguiente = nuevo;
+        final_ = nuevo;
     }
+    tamaño++;
+}
 
     /**
      * Consulta la solicitud al FRENTE sin quitarla de la cola.
