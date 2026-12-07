@@ -406,6 +406,9 @@ Albert Jesus Mamani Huamani realizo la integracion
 con el repositorio, conservando las estructuras de
 datos, pruebas, documentacion y evidencias anteriores.
 
+Gabriel Milandro Saraza Sucasaire implemento pilas y colas, proceso de solicitudes,
+historial de resultados, estructura de datos y prueba de funcionamiento.
+
 La consola se conserva para demostrar las operaciones
 de cola, pila, ABB y AVL.
 
