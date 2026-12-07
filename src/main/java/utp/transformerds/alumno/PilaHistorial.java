@@ -2,6 +2,7 @@ package utp.transformerds.alumno;
 
 import utp.transformerds.ds.Estructuras;
 import utp.transformerds.ds.Resultado;
+import java.util.Objects;
 
 /**
  * PILA DE HISTORIAL (LIFO)
@@ -49,10 +50,12 @@ public final class PilaHistorial implements Estructuras.Pila {
      * El nuevo nodo apunta hacia abajo al que era la cima antes.
      */
     public void apilar(Resultado resultado) {
-        // El nuevo nodo toma el lugar de la cima y apunta a la cima anterior
-        cima = new Nodo(resultado, cima);
-        tamaño++;
-    }
+    Objects.requireNonNull(resultado, "El resultado no puede ser null");
+
+    // El nuevo nodo toma el lugar de la cima y apunta a la cima anterior
+    cima = new Nodo(resultado, cima);
+    tamaño++;
+}
 
     /**
      * Consulta el resultado en la cima sin quitarlo.
