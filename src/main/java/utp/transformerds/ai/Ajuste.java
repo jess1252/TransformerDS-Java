@@ -136,3 +136,5 @@ public final class Ajuste {
         return Math.sqrt(suma);
     }
 }
+saddas
+    
